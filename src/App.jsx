@@ -6,10 +6,14 @@ import Events from "./components/Events";
 import MapSection from "./components/MapSection";
 import RSVP from "./components/RSVP";
 import Footer from "./components/Footer";
+import useGentleScroll from "./utils/useGentleScroll";
 
 export default function App() {
   const [opened, setOpened] = useState(false);
   const handleOpened = useCallback(() => setOpened(true), []);
+
+  // Depois de abrir, o convite desce devagar até o fim da capa
+  useGentleScroll(opened && weddingData.autoScroll.enabled, weddingData.autoScroll);
 
   // Pré-carrega a foto principal enquanto o envelope está na tela
   useEffect(() => {

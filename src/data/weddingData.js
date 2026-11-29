@@ -48,6 +48,14 @@ message: "É uma coisa extraordinária quando conhecemos alguém com quem podemo
   // Foto de capa (hero): foto-11 tem espaço de céu acima do casal para o texto
   heroPhoto: "/images/foto-1.jpg",
 
+  // Rolagem automática e lenta depois que o convite abre (para mostrar que há mais conteúdo abaixo).
+  // Ela para sozinha assim que o convidado toca, rola ou digita. Use enabled: false para desligar.
+  autoScroll: {
+    enabled: true,
+    delayMs: 3500, // espera após o convite abrir
+    durationMs: 4500, // tempo da descida até o fim da capa (maior = mais devagar)
+  },
+
 
 
   // Fotos da galeria (retrato): foto-2.jpg até foto-10.jpg. Adicione ou remova à vontade.
