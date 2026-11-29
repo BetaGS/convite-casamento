@@ -1,0 +1,3 @@
+.rsvp { display: grid; justify-items: center; gap: 2rem; text-align: center; }
+.rsvp__notice { max-width: 42ch; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--platinum); }
+.rsvp__btn { gap: 0.7rem; width: 100%; max-width: 360px; }
